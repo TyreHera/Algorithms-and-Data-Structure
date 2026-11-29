@@ -97,7 +97,7 @@ YES
 ``` py
 YES
 ```
-[Решение](FullGrpah.cpp)
+[Решение](FullGraph.cpp)
 ---
 
 # Обход в глубину
