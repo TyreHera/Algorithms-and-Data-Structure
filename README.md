@@ -16,3 +16,5 @@
 * [Файлы](BinarySearchTree) - [Условия](BinarySearchTree/README.md)
 ## Невзвешенные графы
 * [Файлы](UnweightedGraph) - [Условия](UnweightedGraph/README.md)
+## Взвешенные графы
+* [Файлы](WeightedGraph) - [Условия](WeightedGraph/README.md)
